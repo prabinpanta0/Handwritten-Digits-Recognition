@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+keras
+tensorflow
+# tensorflow[and-cuda] # install a big program called CUDA for it to work. If you don't have a compatible NVIDIA GPU, it will run on CPU but slower. Good luck with installing CUDA. It will kill you if you lack even a bit of patience.
+
+# Install these inside an enviroment not on the system.
+# If you are windows user you will definitely try to install in the system but i will still recommend using a virtual environment.
+# tensorflow[and-cuda] is optional
+# I have tested installed them on python3.11 enviroment on Arch Linux with GPU and Cuda (13.0.2-3) support
